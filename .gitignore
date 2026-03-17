@@ -1,0 +1,212 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.production.local
+
+# Build & Runtime
+.next/
+out/
+build/
+dist/
+*.tsbuildinfo
+
+# Development
+.DS_Store
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+.c9/
+*.iml
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.c9/
+*.sublime-workspace
+*.sublime-project
+.editorconfig
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+.jest_cache/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Next.js specific
+.next/
+.nextjs/
+out/
+.turbo/
+
+# Vercel
+.vercel/
+
+# Cache
+.eslintcache
+.stylelintcache
+.cache/
+.vuepress/dist
+
+# Temp files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+mongo.log
+
+# Uploads
+public/uploads/
+public/temp/
+
+# Certificates
+*.pem
+*.crt
+*.key
+
+# Blockchain/Web3
+.secret
+private_key
+WALLET_SECRET
+keypair.json
+private_keys/
+
+# Solana CLI
+target/
+.anchor/
+.ammanClient.json
+
+# Local development files
+local.env
+sandbox/
+
+# Dependency directories (optional)
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional REPL history
+.node_repl_history
+
+# Optional lock file
+*.lock
+
+# macOS
+.AppleDouble
+.LSOverride
+.TemporaryItems
+
+# Windows
+$RECYCLE.BIN/
+ehthumbs.db
+Desktop.ini
+
+# Linux
+.directory
+
+# Docker
+docker-compose.override.yml
+.dockerignore
+
+# CI/CD
+.github/workflows/
+.gitlab-ci.yml
+.travis.yml
+.circleci/
+
+# Generated files
+*.generated.ts
+*.generated.js
+
+# Package manager
+package-lock.json~
+yarn.lock~
+
+# Misc
+.turbopack
+.partytown/
+
+# Type checking
+.type-check
+
+# Playwright/Cypress
+test-results/
+playwright-report/
+cypress/videos/
+cypress/screenshots/
+
+# Storybook
+storybook-static/
+
+# Database snapshots
+.mongorc.js
+
+# Private API keys (security)
+.keys/
+secrets/
+credentials/
+
+# Compiled files
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Development databases
+*.sqlite-wal
+*.sqlite-shm
+
+# Yarn 2
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# Misc development
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# IDE plugins
+.eslintignore
+.prettierignore
